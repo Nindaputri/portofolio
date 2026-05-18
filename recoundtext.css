@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7fb;
+    padding: 30px;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ffe4f1;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.2);
+}
+
+.icon {
+    font-size: 50px;
+    background: #ff69b4;
+    color: white;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.header h1 {
+    color: #d63384;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* CARD */
+.card {
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(255, 182, 193, 0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* WARNA CARD */
+.purple {
+    background: #ffeaf5;
+}
+
+.purple h2 {
+    color: #d63384;
+}
+
+.orange {
+    background: #ccebff;
+}
+
+.orange h2 {
+    color: #e83e8c;
+}
+
+.green {
+    background: #ffe6f0;
+}
+
+.green h2 {
+    color: #c2185b;
+}
+
+.blue {
+    background: #ccebff;
+}
+
+.blue h2 {
+    color: #ad1457;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .card h2 {
+        font-size: 24px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+}
